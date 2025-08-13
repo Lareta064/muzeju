@@ -5,12 +5,13 @@ header.header
 			span Muzeju nakts <br>2020.gada 16.maijā
 			
 		//nav wrapper
-		.header-nav
+		.header-nav#header-menu
 			.header-nav__content
 				ul.menu-list
 					li.menu-list__item.has-drop-menu
-						a(href="#!").menu-list__link Aktualitātes
-						span.menu-list__btn
+						.menu-list-group
+							a(href="#!").menu-list__link Aktualitātes
+							span.menu-list__btn
 						//submenu
 						.drop-menu__block
 							ul.drop-menu__list
@@ -23,8 +24,9 @@ header.header
 					li.menu-list__item
 						a(href="#!").menu-list__link Afiša
 					li.menu-list__item.has-drop-menu
-						a(href="#!").menu-list__link Arhīvs
-						span.menu-list__btn
+						.menu-list-group
+							a(href="#!").menu-list__link Arhīvs
+							span.menu-list__btn
 						//submenu
 						.drop-menu__block
 							ul.drop-menu__list
@@ -63,8 +65,11 @@ header.header
 					li.menu-list__item
 						a(href="#!").menu-list__link Kontakti
 					
-		
-		//menu-toggle
+				//social
+				.social-block
+					a(href="#!").social-link W
+					a(href="#!").social-link Tg
+					a(href="#!").social-link Ln
 		button.menu-toggle#menu-toggle
 			span
 	
