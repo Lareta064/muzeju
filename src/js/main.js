@@ -5,10 +5,11 @@ document.addEventListener("DOMContentLoaded", function () {
     const mobileMenu = document.querySelector('#header-menu');
     
     menuButton.addEventListener('click', ()=> {
-      
+      const elActive = mobileMenu.querySelector('.has-drop-menu.active');
       if( menuButton.classList.contains('active')){
         menuButton.classList.remove('active');
         mobileMenu.classList.remove('active');
+        if(elActive){elActive.classList.remove('active');}
         bodyEl.classList.remove('lock');
         
       }else{
@@ -18,19 +19,24 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
    
-   const mobileHasSubMenu = mobileMenu.querySelectorAll('.has-drop-menu');
-   if(mobileHasSubMenu.length>0){
-    mobileHasSubMenu.forEach((el)=>{
-      const elActive = mobileMenu.querySelector('.has-drop-menu.active');
-      const elBtn = el.querySelector('.menu-list__btn');
-      
-      elBtn.addEventListener('click', ()=>{
-        if( elActive){
-          elActive.classList.remove('active');         
-        }
-        el.classList.toggle('active');
-      })
-    })
-   }
+const mobileHasSubMenu = mobileMenu.querySelectorAll('.has-drop-menu');
+
+if (mobileHasSubMenu.length > 0) {
+  mobileHasSubMenu.forEach((el) => {
+    const elBtn = el.querySelector('.menu-list__btn');
+
+    elBtn.addEventListener('click', () => {
+      const isActive = el.classList.contains('active');
+
+      // Снимаем active со всех
+      mobileHasSubMenu.forEach(item => item.classList.remove('active'));
+
+      // Если элемент не был активен — активируем
+      if (!isActive) {
+        el.classList.add('active');
+      }
+    });
+  });
+}
 })
 
