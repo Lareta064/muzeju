@@ -5,7 +5,43 @@ block content
 	include ../sections/_header.pug
 	main.main-page
 		section.promo(style="background-image: url(./img/promo.webp)")
-			
+		section.about-short.py-50.txt-center
+			.container
+				h2.h2 Muzeju nakts – 2020.GADA 16.MAIJĀ
+				.about-short__txt
+					p Akcija Muzeju nakts ir apliecinājusi savu noturību jau 15 gadus, ik pavasari aicinot apmeklētājus iepazīt kultūras mantojumu saistībā ar kādu mums visiem nozīmīgu tēmu. Pēdējos gados Muzeju nakts devīze ir sasaukusies ar Latvijas simtgades tematiku.
+
+					p 2020. gadā, kad svinam Neatkarības karā gūto uzvaru, aicinām muzejus ļauties patiesai brīvībai – izbaudīt izvēles un iztēles brīvību.
+
+					p 16. maijā Muzeju nakts dalībnieki atbilstoši savām spējām un iespējām pieteiks un interpretēs katrs savu Muzeju nakts tēmu.
+
+					p Lai dzīvo Brīvība!
+	
+		section.partners.py-50
+			.container
+				h2.h2.txt-center Organizatori
+				.partners-cards.two-columns
+					//single card
+					.partner-card
+						img(src='./img/partner1.webp' width='' height='' loading='lazy' alt='img')
+					//single card
+					.partner-card
+						img(src='./img/partner2.webp' width='' height='' loading='lazy' alt='img')
+					//single card
+					.partner-card
+						img(src='./img/partner3.webp' width='' height='' loading='lazy' alt='img')
+					//single card
+					.partner-card
+						img(src='./img/partner4.webp' width='' height='' loading='lazy' alt='img')
+	
+		section.our-tweets.py-50.pb-120
+			.container
+				h2.h2.txt-center Seko mums:
+				.our-tweets__list
+					a.txt-accent(href="#!") Tweets by @muzeju_nakts
+					
+
+	
 	include ../sections/_footer.pug	
 			
 block variables

@@ -13,4 +13,8 @@
 		left: 0;
 		background-color: rgba(28, 28, 28, 0.63);
 	}
+	@media (max-width: 1199px) {height: 500px;}
+	@media (max-width: 767px) {height: auto;min-height:420px}
+	
+	
 }

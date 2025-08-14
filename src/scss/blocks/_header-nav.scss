@@ -116,7 +116,6 @@
 			&:hover{color: var(--text)}
 			@media (max-width: 1023px) {
 				border-bottom: 1px solid #ffffff;
-        		
 				padding: 19px 20px;
 			}
 		}
@@ -135,10 +134,13 @@
 
 .header-nav__content{
 	position: relative;
-	.social-block{
+	.header-nav__row{
+		display: flex;
+		align-items: center;
+		column-gap:24px;
 		position: absolute;
 		right: 0;
-		bottom: -40px;
+		bottom: -44px;
 		z-index: 2;
 		@media (max-width: 1023px) {
 		position: relative;
@@ -147,6 +149,7 @@
 		}
 	}
 }
+
 .header-nav{
 	@media (max-width: 1023px) {
 		display: flex;
@@ -162,7 +165,7 @@
 		transition: .3s; 
 		&.active{transform: translateX(0);}
 	   .header-nav__content{
-		 max-width: 400px;
+		 max-width: 424px;
 		 width: 100%;
 		 background-color: #fff;
 		 padding: 16px;

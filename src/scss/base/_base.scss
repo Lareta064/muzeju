@@ -170,3 +170,43 @@ input::placeholder, textarea::placeholder{
 	   padding-right: 20px;
 	}
 }
+.svg-home, .svg-facebook, .svg-twitter{
+	width: 24px;
+	height: 24px;
+	display: block;
+	color: var(--accent);
+	cursor:pointer;
+	flex-shrink: 0;
+	&:hover{color:#8c8c8c;}
+}
+
+.two-columns{
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap:32px;
+	&>*{grid-column: span 6;}
+}
+// typography
+.txt-center{text-align: center;}
+.txt-right{text-align: right;}
+.txt-accent{color: var(--accent);}
+.py-50{
+	padding-block: 50px;
+	
+	@media (max-width: 767px) {
+	   padding-block: 30px;
+	}
+}
+.pb-120{
+	padding-bottom: 120px;
+	@media (max-width: 767px) {
+	  padding-bottom: 60px;
+	}
+}
+.h2{
+	font-size: 30px;
+	margin-bottom: 1em;
+	font-family: var(--second-family);
+	font-weight: 600;
+	line-height: 1.4;
+}

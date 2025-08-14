@@ -66,10 +66,18 @@ header.header
 						a(href="#!").menu-list__link Kontakti
 					
 				//social
-				.social-block
-					a(href="#!").social-link W
-					a(href="#!").social-link Tg
-					a(href="#!").social-link Ln
+				.header-nav__row
+					a(href="index.html").home-link
+						svg.svg-home
+							use(href='./img/sprite.svg#svg-home')
+					.social-block
+						a(href="#!").social-link
+							svg.svg-facebook
+								use(href='./img/sprite.svg#svg-facebook')
+						a(href="#!").social-link
+							svg.svg-twitter
+								use(href='./img/sprite.svg#svg-twitter')
+						
 		button.menu-toggle#menu-toggle
 			span
 	
