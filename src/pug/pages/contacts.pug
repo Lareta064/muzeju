@@ -1,0 +1,45 @@
+extends ../layouts/layout.pug
+
+block content
+	
+	include ../sections/_header-inner.pug
+	main.inner-page
+		
+		section.contacts.py-120
+			.container
+				.contacts-content.two-columns
+					.contacts__left
+						h2.h2 Kontakti
+						.contacts__txt
+							p.fs-16 Akcijas Muzeju nakts koordinatore
+							p.h-16 Gundega Dreiblate
+							.contacts-links
+								.contact-group
+									span.contact-name e-pasts:
+									a.contact-link.txt-accent(href="mailto:info@muzeju-nakts.lv") info@muzeju-nakts.lv
+								.contact-group
+									span.contact-name Tālr.
+									a.contact-link(href="tel:") 67330303
+				
+					.contacts__form
+						form.feedback-form(action="" method="method")
+							.form-item
+								label.form-label Vārds #[span.txt-red *]
+								input(type="text" name="name" required)
+							
+							.form-item
+								label.form-label Tālrunis #[span.txt-red *]
+								input(type="text" name="phone" required)
+							.form-item
+								label.form-label E-pasts #[span.txt-red *]
+								input(type="text" name="email" required)
+							.form-item
+								label.form-label Jūsu ziņojums šeit... #[span.txt-red *]
+								textarea(name="message")
+							.form-btn
+								button.btn(type="submit") Nosūtīt
+	
+	include ../sections/_footer.pug	
+			
+block variables
+	-var title = "Project";

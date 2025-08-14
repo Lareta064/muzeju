@@ -189,12 +189,20 @@ input::placeholder, textarea::placeholder{
 // typography
 .txt-center{text-align: center;}
 .txt-right{text-align: right;}
+.txt-red{color: red;}
 .txt-accent{color: var(--accent);}
 .py-50{
 	padding-block: 50px;
 	
 	@media (max-width: 767px) {
 	   padding-block: 30px;
+	}
+}
+.py-120{
+	padding-block: 120px;
+	
+	@media (max-width: 767px) {
+	   padding-block: 60px;
 	}
 }
 .pb-120{
@@ -209,4 +217,107 @@ input::placeholder, textarea::placeholder{
 	font-family: var(--second-family);
 	font-weight: 600;
 	line-height: 1.4;
+}
+.custom-text{
+	font-size: 16px;
+	line-height: 1.4;
+	p{margin-bottom: 12px;}
+	h1, h2, h3, h4{
+		font-size: 20px;
+		margin: 0;
+		padding: 0;
+		margin-bottom: 1em;
+		margin-top: 2em;
+		a{
+			font-weight: 400;
+			text-decoration-skip-ink: none;
+			text-decoration: underline;
+			display: inline;
+			transition: .3s; 
+			&:hover{color: var(--accent);}
+		}
+	}
+	a{
+		font-weight: 400;
+		text-decoration-skip-ink: none;
+		text-decoration: underline;
+		display: inline;
+		transition: .3s; 
+		&:hover{color: var(--accent);}
+	}
+	ul, ol{
+		margin: 0;
+		padding: 0;
+		margin-left: 16px;
+		margin-block: 16px;
+		li{
+			position: relative;
+			ul{
+				margin-left: 20px;
+				margin-top: 10px;
+				li +li{margin-top: 10px;}
+			}
+		}
+		li +li{margin-top: 16px;}	
+		
+	}
+	ul li{
+		&:before{
+				content:'';
+				display: inline-block;
+				vertical-align: middle;
+				width: 6px;
+				height: 6px;
+				border-radius: 50%;
+				background-color: var(--accent);
+				flex-shrink: 0;
+				margin-right: 12px;
+
+			}
+	}
+}
+.btn{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 600;
+	padding-inline: 35px;
+	font-family: var(--third-family);
+	border:2px solid var(--accent);
+	background-color:var(--accent);
+	text-transform: uppercase;
+	color: white;
+	font-size: 16px;
+	height: 44px;
+	transition: .3s;
+	letter-spacing: 0.02em;
+	&:hover{
+		color: var(--accent);
+		background-color: #fff;
+	}
+}
+// form
+.form-item{
+	position: relative;
+	margin-bottom: 24px;
+	input, textarea{
+		width: 100%;
+		display: block;
+		height: 40px;
+		border-bottom: 1px solid #8c8c8c;
+
+	}
+	textarea{
+		height: 80px;
+		padding-block:16px;
+	}
+}
+.form-label{
+	font-size: 14px;
+	letter-spacing:  0.02em;
+	padding-bottom: 8px;
+	text-transform: uppercase;
+	display: flex;
+	column-gap: 5px;
+	font-family: vaar(--third-family);
 }
